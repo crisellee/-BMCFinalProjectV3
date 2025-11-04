@@ -66,4 +66,5 @@ class DefaultFirebaseOptions {
     projectId: 'my-ecommerce-app-123-d3c21',
     storageBucket: 'my-ecommerce-app-123-d3c21.firebasestorage.app',
   );
+
 }

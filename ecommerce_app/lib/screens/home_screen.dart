@@ -1,6 +1,8 @@
+// Part 1: Imports
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 
+// Part 2: Widget Definition
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
@@ -10,11 +12,13 @@ class HomeScreen extends StatelessWidget {
       appBar: AppBar(
         title: const Text('Home'),
         actions: [
+          // 1. Add an IconButton to the AppBar
           IconButton(
             icon: const Icon(Icons.logout),
             onPressed: () {
+              // 2. Call Firebase to sign out
               FirebaseAuth.instance.signOut();
-              // No navigation needed. AuthWrapper handles redirect.
+              // We don't need to navigate. The AuthWrapper will handle it.
             },
           )
         ],
@@ -25,3 +29,4 @@ class HomeScreen extends StatelessWidget {
     );
   }
 }
+
