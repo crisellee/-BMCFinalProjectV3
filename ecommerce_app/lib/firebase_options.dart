@@ -50,21 +50,19 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyB_bB6uReQ92NZzdCDEsZIvoqxsKy8tr6I',
-    appId: '1:711899411651:web:1865f3361ad9b6ceb25e76',
-    messagingSenderId: '711899411651',
-    projectId: 'my-ecommerce-app-123-d3c21',
-    authDomain: 'my-ecommerce-app-123-d3c21.firebaseapp.com',
-    storageBucket: 'my-ecommerce-app-123-d3c21.firebasestorage.app',
-    measurementId: 'G-QTFZ5P034Y',
+    apiKey: 'AIzaSyC7wCmOKgi7_CmJLGOE30rol1lw8u-Vr8w',
+    appId: '1:584518420343:web:b20db4582f4eebd75e8372',
+    messagingSenderId: '584518420343',
+    projectId: 'my-ecommerce-app-123-c615c',
+    authDomain: 'my-ecommerce-app-123-c615c.firebaseapp.com',
+    storageBucket: 'my-ecommerce-app-123-c615c.firebasestorage.app',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyB-ydO7L9JG_Lf-mPwndEpTJ2STJGOmWTo',
-    appId: '1:711899411651:android:8c738170baf34d54b25e76',
-    messagingSenderId: '711899411651',
-    projectId: 'my-ecommerce-app-123-d3c21',
-    storageBucket: 'my-ecommerce-app-123-d3c21.firebasestorage.app',
+    apiKey: 'AIzaSyC2VnAdw_E7Sp7QSvyzrq13m05r9-lHrBg',
+    appId: '1:584518420343:android:d16a570a7c1afd8e5e8372',
+    messagingSenderId: '584518420343',
+    projectId: 'my-ecommerce-app-123-c615c',
+    storageBucket: 'my-ecommerce-app-123-c615c.firebasestorage.app',
   );
-
 }
